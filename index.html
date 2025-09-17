@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text to Speech Converter</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome (for icons) -->
+  <script src="https://kit.fontawesome.com/07e9e5aaca.js" crossorigin="anonymous"></script>
+
+  <!-- App Script -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="hero">
+    <!-- Title -->
+    <h1>Text to speech <span>Converter</span></h1>
+
+    <!-- Input text area -->
+    <textarea placeholder="Write text please..." id="txt"></textarea>
+
+    <!-- Controls row -->
+    <div class="row">
+      <!-- Voice selection dropdown -->
+      <div class="select-wrapper">
+        <select id="slc"></select>
+        <i class="fa-solid fa-chevron-down"></i>
+      </div>
+
+      <!-- Play button -->
+      <button id="btn">
+        Listen <i class="fa-solid fa-circle-play"></i>
+      </button>
+    </div>
+  </div>
+</body>
+</html>
+
